@@ -2,7 +2,7 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # John R. D'Orazio <priest@johnromanodorazio.com>, 2022.
-# "John R. D'Orazio" <priest@johnromanodorazio.com>, 2024, 2025.
+# "John R. D'Orazio" <priest@johnromanodorazio.com>, 2024, 2025, 2026.
 # OpenAI <noreply-mt-openai@weblate.org>, 2024.
 # Weblate Admin <admin@example.com>, 2024.
 msgid ""
@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-02-13 15:40+0000\n"
-"PO-Revision-Date: 2025-12-04 22:22+0000\n"
+"PO-Revision-Date: 2026-12-22 23:27+0000\n"
 "Last-Translator: \"John R. D'Orazio\" <priest@johnromanodorazio.com>\n"
 "Language-Team: German <https://translate.johnromanodorazio.com/projects/"
 "liturgical-calendar/alexa-interactive/de/>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13.3\n"
+"X-Generator: Weblate 2026.8.1\n"
 
 #: includes/AlexaSkill.php:214
 msgid "Hello from Catholic Liturgy!"
@@ -330,7 +330,7 @@ msgstr "rosa"
 
 #: includes/enums/LitCommon.php:56
 msgid "Proper"
-msgstr "Eigen"
+msgstr "Eigentexte"
 
 #. translators: context = from the Common of nn
 #: includes/enums/LitCommon.php:58
@@ -523,7 +523,7 @@ msgstr "der"
 
 #: includes/enums/LitCommon.php:268
 msgid "From the Common"
-msgstr "Aus dem Gemeinsamen"
+msgstr "Aus den Commune-Texten"
 
 #. translators: when there are multiple possible commons, this will be the glue "or from the common of..."
 #: includes/enums/LitCommon.php:272
