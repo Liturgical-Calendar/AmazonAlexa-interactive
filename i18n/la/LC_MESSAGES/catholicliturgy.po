@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-02-13 15:40+0000\n"
-"PO-Revision-Date: 2026-12-22 23:27+0000\n"
+"PO-Revision-Date: 2026-12-26 03:08+0000\n"
 "Last-Translator: \"John R. D'Orazio\" <priest@johnromanodorazio.com>\n"
 "Language-Team: Latin <https://translate.johnromanodorazio.com/projects/"
 "liturgical-calendar/alexa-interactive/la/>\n"
@@ -300,7 +300,7 @@ msgstr "viridis"
 #. translators: context = liturgical color
 #: includes/enums/LitColor.php:26
 msgid "purple"
-msgstr "purpura"
+msgstr "violaceus"
 
 #. translators: context = liturgical color
 #: includes/enums/LitColor.php:29
@@ -359,112 +359,112 @@ msgstr "Sanctorum et Sanctarum"
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:73
 msgid "For One Martyr"
-msgstr "Pro uno martyre"
+msgstr "pro uno martyre"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:75
 msgid "For Several Martyrs"
-msgstr "Pro pluribus martyribus"
+msgstr "pro pluribus martyribus"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:77
 msgid "For Missionary Martyrs"
-msgstr "Pro missionariis martyribus"
+msgstr "pro missionariis martyribus"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:79
 msgid "For One Missionary Martyr"
-msgstr "Pro uno missionario martyre"
+msgstr "pro uno missionario martyre"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:81
 msgid "For Several Missionary Martyrs"
-msgstr "Pro pluribus missionariis martyribus"
+msgstr "pro pluribus missionariis martyribus"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:83
 msgid "For a Virgin Martyr"
-msgstr "Pro virgine martyre"
+msgstr "pro virgine martyre"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:85
 msgid "For a Holy Woman Martyr"
-msgstr "Pro sancta muliere martyre"
+msgstr "pro sancta muliere martyre"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:87
 msgid "For a Pope"
-msgstr "Pro papa"
+msgstr "pro papa"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:89
 msgid "For a Bishop"
-msgstr "Pro episcopo"
+msgstr "pro episcopo"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:91
 msgid "For One Pastor"
-msgstr "Pro uno pastore"
+msgstr "pro uno pastore"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:93
 msgid "For Several Pastors"
-msgstr "Pro pluribus pastoribus"
+msgstr "pro pluribus pastoribus"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:95
 msgid "For Founders of a Church"
-msgstr "Pro fundatoribus ecclesiarum"
+msgstr "pro fundatoribus Ecclesiarum"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:97
 msgid "For One Founder"
-msgstr "Pro uno fundatore"
+msgstr "pro uno fundatore"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:99
 msgid "For Several Founders"
-msgstr "Pro pluribus fundatoribus"
+msgstr "pro pluribus fundatoribus"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:101
 msgid "For Missionaries"
-msgstr "Pro missionariis"
+msgstr "pro missionariis"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:103
 msgid "For One Virgin"
-msgstr "Pro una virgine"
+msgstr "pro una virgine"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:105
 msgid "For Several Virgins"
-msgstr "Pro pluribus virginibus"
+msgstr "pro pluribus virginibus"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:107
 msgid "For Several Saints"
-msgstr "Pro pluribus sanctis"
+msgstr "pro pluribus sanctis"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:109
 msgid "For One Saint"
-msgstr "Pro uno sancto"
+msgstr "pro uno sancto"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:111
 msgid "For an Abbot"
-msgstr "Pro abbate"
+msgstr "pro abbate"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:113
 msgid "For a Monk"
-msgstr "Pro monacho"
+msgstr "pro monacho"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:115
 msgid "For a Nun"
-msgstr "Pro moniali"
+msgstr "pro moniali"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:117
@@ -474,17 +474,17 @@ msgstr "Pro religiosis"
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:119
 msgid "For Those Who Practiced Works of Mercy"
-msgstr "Pro iis qui opera misericordiæ exercuerunt"
+msgstr "pro iis qui opera misericordiæ exercuerunt"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:121
 msgid "For Educators"
-msgstr "Pro educatoribus"
+msgstr "pro educatoribus"
 
 #. translators: context = from the Common of nn: nn
 #: includes/enums/LitCommon.php:123
 msgid "For Holy Women"
-msgstr "Pro sanctis mulieribus"
+msgstr "pro sanctis mulieribus"
 
 #. translators: (singular feminine) glue between "From the Common" and the actual common. Latin: leave empty!
 #: includes/enums/LitCommon.php:168 includes/enums/LitCommon.php:180
